@@ -1,0 +1,48 @@
+body {
+    background-color: #000000;
+    color: #c9d1d9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #9002bb;
+    margin-bottom: 15px;
+}
+
+h1 { font-size: 1.4rem; margin-bottom: 8px; color: #9002bb; }
+p { font-size: 0.95rem; color: #ffffff; margin-bottom: 35px; }
+
+.links { display: flex; flex-direction: column; gap: 16px; }
+
+.link-card {
+    background-color: #9002bb;
+    border: 1px solid #000000;
+    padding: 16px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.link-card:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    transform: scale(1.02);
+}
